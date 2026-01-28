@@ -1,0 +1,105 @@
+body{
+  height:100vh;
+  background:linear-gradient(135deg,#3b78c7,#1f5499,#b7daf1,#c9e1f1);
+  font-family:'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+.navbar{
+  width:90%;
+  height:70px;
+  background:linear-gradient(135deg,#0f172a,#020617);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 30px;
+  position:relative;
+  border-radius:12px;
+}
+
+
+.logo{
+  color:#e2e8f0;
+  font-size:20px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:28px;
+  align-items: center;
+}
+
+.menu li{
+  color:#cbd5f5;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.menu li:hover{
+  color:#38bdf8;
+}
+
+
+.btn{
+  background:linear-gradient(135deg,#f3211a,#0ea5e9);
+  border:none;
+  padding:10px 22px;
+  border-radius:22px;
+  color:white;
+  font-size:14px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:white;
+  color:#0284c7;
+}
+
+.nav-one{
+  top:40px;
+  left:5%;
+}
+
+.nav-two{
+  top:97px;
+  left:5%;
+}
+
+.nav-three{
+  top:150px;
+  left:5%;
+}
+
+h1{
+  text-align: center;
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 100px;
+  background:linear-gradient(135deg,#f3211a,#0ea5e9);
+}
+.footer{
+  width:100%;
+  height:560px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:transparent;
+}
+
+.footer p{
+  font-size:13px;
+  color:#334155;
+  text-align:center;
+  letter-spacing:0.5px;
+}
+
+.footer span{
+  font-weight:600;
+  color:#0f172a;
+}
